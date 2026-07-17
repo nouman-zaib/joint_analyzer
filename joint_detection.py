@@ -81,7 +81,7 @@ def train_model():
 class JointHealthApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("Joint Health Analyzer")
+        self.root.title("Joint Analyzer")
         self.root.geometry("1150x800")
         self.root.configure(bg=BG_DARK)
         self.root.resizable(True, True)
@@ -103,10 +103,10 @@ class JointHealthApp:
     def _build_header(self):
         hdr = tk.Frame(self.root, bg=BG_DARK, pady=8)
         hdr.pack(fill="x", padx=16, pady=(10, 0))
-        tk.Label(hdr, text="🦴  Joint Health Analyzer",
+        tk.Label(hdr, text="🦴  Joint Analyzer",
                  bg=BG_DARK, fg=ACCENT,
                  font=("Segoe UI", 14, "bold")).pack(side="left")
-        tk.Label(hdr, text="Analyzer Tool",
+        tk.Label(hdr, text="",
                  bg=BG_DARK, fg=TEXT_SEC,
                  font=("Segoe UI", 9)).pack(side="left", padx=14)
 
